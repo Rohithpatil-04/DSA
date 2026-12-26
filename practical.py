@@ -5,8 +5,29 @@ class book:
         self.author_name = author_name
 
 
+class member:
+    def __init__(self,m_id ,m_name):
+        self.memberid =m_id
+        self.member_name = m_name
+
+
+
+# m1=member(10,"ravi")
+# print("memberid",m_id)
+# print("membername",m_name)
+
+
+# b1=book(1,"python","ashwini")
+
+# print("bookid",b1.book_id)
+# print("bookname",b1.b_name)
+# print("author",b1.author_name)
+
+
 b1=book(1,"python","ashwini")
+m1=member(10,"ravi")
+
 
 print("bookid",b1.book_id)
-print("bookname",b1.b_name)
-print("author",b1.author_name)
+
+print("memberid", m1.memberid)
