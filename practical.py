@@ -5,10 +5,10 @@ class book:
         self.author_name = author_name
 
 
-class member:
-    def __init__(self,m_id ,m_name):
-        self.memberid =m_id
-        self.member_name = m_name
+# class member:
+#     def __init__(self,m_id ,m_name):
+#         self.memberid =m_id
+#         self.member_name = m_name
 
 
 
@@ -24,10 +24,38 @@ class member:
 # print("author",b1.author_name)
 
 
-b1=book(1,"python","ashwini")
-m1=member(10,"ravi")
+# b1=book(1,"python","ashwini")
+# m1=member(10,"ravi")
 
 
-print("bookid",b1.book_id)
+# print("bookid",b1.book_id)
 
-print("memberid", m1.memberid)
+# print("memberid", m1.memberid)
+
+
+class library:
+    def __init__(self):
+        self.books=[]
+
+
+    def add_book(self,book):
+        self.books.append(book)
+
+    def display_book(self):
+        for book in self.books:
+            print(book.book_id, book.b_name,book.author_name)
+
+
+b1=book(2,"java","virat")
+b2=book(3,"cplus","dhoni")
+
+
+lib=library()
+
+
+lib.add_book(b1)
+
+lib.add_book(b2)
+
+
+lib.display_book()
