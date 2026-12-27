@@ -41,21 +41,58 @@ class library:
     def add_book(self,book):
         self.books.append(book)
 
-    def display_book(self):
+    def issue_book(self,book_id):
         for book in self.books:
-            print(book.book_id, book.b_name,book.author_name)
+            if book.book_id == book_id:
+                if book.available :
+                    book.available = False
+                    print("book issued suceesfully")
+                else:
+                    print("book already issued")
+
+                return 
+
+    def return_book(self,book_id):
+        for book in self.books:
+            if book.book_id ==book_id:
+                if book.available:
+                    book.available = True
+                    print("book returned sucessfully")
+
+                else:
+                    print("book was not issued")
+
+                return 
+
+        print("book was not found")
 
 
-b1=book(2,"java","virat")
-b2=book(3,"cplus","dhoni")
 
+        b1 = self.books(101, "Python")
 
-lib=library()
-
-
+lib = library()
 lib.add_book(b1)
 
-lib.add_book(b2)
+lib.issue_book(101)
+lib.return_book(101)
+
+#     def display_book(self):
+#         for book in self.books:
+#             print(book.book_id, book.b_name,book.author_name)
 
 
-lib.display_book()
+# b1=book(2,"java","virat")
+# b2=book(3,"cplus","dhoni")
+
+
+# lib=library()
+
+
+# lib.add_book(b1)
+
+# lib.add_book(b2)
+
+
+# lib.display_book()
+
+    
